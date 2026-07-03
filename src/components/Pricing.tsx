@@ -15,7 +15,7 @@ const Pricing = () => {
                  <p className='text-2xl mb-8'>
                       {option.title}
                       {option.title ==='Pro'&&(
-                        <span className='bg-gradient-to-r from-orange-500 to-red-400 text-transparent bg-clip-text text-base mb-4 ml-2'>
+                        <span className='bg-linear-to-r from-orange-500 to-red-400 text-transparent bg-clip-text text-base mb-4 ml-2'>
                         (Most Popular)
                         </span>
                       )}

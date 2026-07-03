@@ -1,6 +1,6 @@
 
 import { BotMessageSquare, Fingerprint, ShieldHalf, RotateCcw, Sparkles, Globe } from 'lucide-react'
-import { CheckCircle2 } from 'lucide-react'
+
 
     import user1 from '../assets/photo/user1.jpg'
     import user2 from '../assets/photo/user2.jpg'

@@ -7,7 +7,7 @@ const Workflow = () => {
   return (
     <div className="mt-20">
        <h2 className="text-2xl sm:text-4xl text-center mt-6 tracking-wide">
-        Accelerate your    <span className="bg-gradient-to-r from-orange-500 to-orange-800 text-transparent bg-clip-text">
+        Accelerate your    <span className="bg-linear-to-r from-orange-500 to-orange-800 text-transparent bg-clip-text">
           {''} 
           Coding Workflow
         </span>
